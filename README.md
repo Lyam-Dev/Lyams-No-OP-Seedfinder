@@ -48,7 +48,7 @@ bash tests/fungus/run.sh
 bash tests/population/run.sh
 ```
 
-Additional tests in `tests/release/` and `tests/modern/` use game or mod-loader APIs and require corresponding local runtime libraries and, where relevant, launch fixtures. See [Verification](VERIFICATION.md) for the scope of release testing.
+Additional tests in `tests/release/` and `tests/modern/` use game or mod-loader APIs and require corresponding local runtime libraries and, where relevant, launch fixtures.
 
 ## Limitations
 
