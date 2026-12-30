@@ -1,0 +1,12 @@
+/build/
+/logs/
+/.idea/
+/.vscode/
+/.gradle/
+/run/
+*.class
+*.jar
+*.zip
+*.log
+__pycache__/
+.DS_Store
